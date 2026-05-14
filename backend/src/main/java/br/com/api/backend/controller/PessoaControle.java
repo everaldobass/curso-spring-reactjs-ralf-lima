@@ -13,11 +13,14 @@ import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
+//import org.springframework.web.bind.annotation.RequestMapping;
 
 
-// @CrossOrigin(value = "*") // Permite requisições do frontend rodando externomente, sem restrições de origem
-@CrossOrigin(origins = "http://localhost:3000") // Permite requisições do frontend rodando em localhost:3000
+@CrossOrigin(value = "*") // Permite requisições do frontend rodando externomente, sem restrições de origem
+//@CrossOrigin(origins = "http://localhost:8080") // Permite requisições do frontend rodando em localhost:3000
 @RestController
+//@RequestMapping("/pessoa")
+
 public class PessoaControle {
 
     @Autowired
